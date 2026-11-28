@@ -1,0 +1,19 @@
+a = complex(8,3)
+b = True
+c = "Harry"
+d = None
+print (a)
+print (b)
+a1 = 9
+print (a + a1)
+print("the type of a is ", type (a))
+print("the type of b is ", type (b))
+print("the type of c is ", type (c))
+dict1 = {"name":"Ashar", "age":15, "canvote":True}
+print(dict1)
+print(5+7)
+print(6-4)
+print(15*4)
+print(7//4)
+print(22//2)
+print(5%3)
